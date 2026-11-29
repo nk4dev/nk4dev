@@ -2,7 +2,7 @@
   <rect x="0.5" y="0.5" width="519" height="211" rx="8" fill="#0a0021" stroke="#30363d"/>
   <text x="20" y="32" fill="#f0f6fc" font-size="15" font-weight="600" font-family="ui-sans-serif, system-ui, sans-serif">Top Languages</text>
   <rect x="20" y="52" width="480" height="12" rx="6" fill="#21262d"/>
-  <g clip-path="url(#bar-clip)"><rect x="20.0" y="52" width="167.2" height="12" fill="#5612ff"/><rect x="187.2" y="52" width="75.8" height="12" fill="#3178c6"/><rect x="263.0" y="52" width="73.8" height="12" fill="#f1e05a"/><rect x="336.8" y="52" width="35.4" height="12" fill="#dea584"/><rect x="372.2" y="52" width="22.4" height="12" fill="#00add8"/><rect x="394.7" y="52" width="18.7" height="12" fill="#3572a5"/><rect x="413.3" y="52" width="15.3" height="12" fill="#b07219"/><rect x="428.6" y="52" width="15.2" height="12" fill="#89e051"/></g>
+  <g clip-path="url(#bar-clip)"><rect x="20.0" y="52" width="167.2" height="12" fill="#5612ff"/><rect x="187.2" y="52" width="75.8" height="12" fill="#3178c6"/><rect x="263.0" y="52" width="73.8" height="12" fill="#f1e05a"/><rect x="336.8" y="52" width="35.4" height="12" fill="#dea584"/><rect x="372.2" y="52" width="22.4" height="12" fill="#00add8"/><rect x="394.6" y="52" width="18.7" height="12" fill="#3572a5"/><rect x="413.3" y="52" width="15.3" height="12" fill="#b07219"/><rect x="428.6" y="52" width="15.2" height="12" fill="#89e051"/></g>
   <defs>
     <clipPath id="bar-clip">
       <rect x="20" y="52" width="480" height="12" rx="6"/>
