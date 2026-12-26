@@ -20,8 +20,6 @@
 </div>
 
 ---
-
-
 ### 📊 GitHub Activity & Languages
 
 <div align="center">
@@ -32,6 +30,28 @@
 
 ![Top Languages](https://raw.githubusercontent.com/nk4dev/nk4dev/output/top-langs.svg)
 <br><br>
+
+---
+
+### 📦 Featured Project: VX3
+
+<table>
+  <tr>
+    <td width="35%" align="center">
+      <img width="220" alt="VX3 Logo" src="https://github.com/user-attachments/assets/119bb530-1a3f-475e-a58e-f98d0dd8b3a2" />
+    </td>
+    <td width="65%">
+      <h3>VX3 — Web3 Development Toolkit</h3>
+      <p>A comprehensive, modular toolkit designed to accelerate Web3 decentralized application workflows.</p>
+      <ul>
+        <li>📖 <strong>Docs:</strong> <a href="https://nknighta.me/vx">nknighta.me/vx</a></li>
+        <li>⚡ <strong>Core:</strong> <a href="https://github.com/nk4dev/vx3">vx3</a> / <a href="https://github.com/nk4dev/vx">vx</a></li>
+        <li>📦 <strong>Ecosystem:</strong> <a href="https://github.com/nk4dev/vx-sdk">vx-sdk</a> / <a href="https://github.com/nk4dev/vx-docs">vx-docs</a></li>
+        <li>🏷️ <strong>Topics:</strong> <a href="https://github.com/topics/vx-web3">#vx-web3</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 ### 🛠️ Tech Stack & Favorite Libraries
@@ -65,27 +85,6 @@
 
 ---
 
-### 📦 Featured Project: VX3
-
-<table>
-  <tr>
-    <td width="35%" align="center">
-      <img width="220" alt="VX3 Logo" src="https://github.com/user-attachments/assets/119bb530-1a3f-475e-a58e-f98d0dd8b3a2" />
-    </td>
-    <td width="65%">
-      <h3>VX3 — Web3 Development Toolkit</h3>
-      <p>A comprehensive, modular toolkit designed to accelerate Web3 decentralized application workflows.</p>
-      <ul>
-        <li>📖 <strong>Docs:</strong> <a href="https://nknighta.me/vx">nknighta.me/vx</a></li>
-        <li>⚡ <strong>Core:</strong> <a href="https://github.com/nk4dev/vx3">vx3</a> / <a href="https://github.com/nk4dev/vx">vx</a></li>
-        <li>📦 <strong>Ecosystem:</strong> <a href="https://github.com/nk4dev/vx-sdk">vx-sdk</a> / <a href="https://github.com/nk4dev/vx-docs">vx-docs</a></li>
-        <li>🏷️ <strong>Topics:</strong> <a href="https://github.com/topics/vx-web3">#vx-web3</a></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
 <!-- Contribution Snake Animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nk4dev/nk4dev/output/github-contribution-grid-snake-dark.svg">
